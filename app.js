@@ -21,7 +21,7 @@ exibirTextoNaTela('p', 'Escolha um número entre 1 e 10');
 function verificarChute() {
     let chute = document.querySelector('input').value;
     if (chute == numeroSecreto) {
-    let palavraTentativa = tentativas > 1? 'tentaivas' : 'tentativa';
+    let palavraTentativa = tentativas > 1? 'tentativas' : 'tentativa';
     let mensagem = `Você descobriu o numero secreto com ${tentativas} ${palavraTentativa}`;
     exibirTextoNaTela('h1', 'Acertou');
     exibirTextoNaTela('p', mensagem);
